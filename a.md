@@ -1,6 +1,7 @@
 # File system
 
-\\\bash src/
+`bash 
+src/
 │ main.py
 │
 ├── commands/
@@ -20,4 +21,4 @@
     ├── db.py
     ├── token.py
     └── path.py
-\\\
+`
