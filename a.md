@@ -1,6 +1,7 @@
+# File system
+
 src/
 │ main.py
-
 │
 ├── commands/
 │   ├── event
@@ -17,5 +18,5 @@ src/
 │
 └── utils/
     ├── db.py
-	├── token.py
+    ├── token.py
     └── path.py
