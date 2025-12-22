@@ -1,7 +1,6 @@
 # File system
 
-\\\bash 
-src/
+\\\bash src/
 │ main.py
 │
 ├── commands/
